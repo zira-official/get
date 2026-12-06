@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="src/get_asset_pictureofficial.png" alt="GET Logo" width="180">
+  <img src="src/assets/get_asset_pictureofficial.png" alt="GET Logo" width="180">
+
+  <div align="center">
+  <img src="src/assets/get_asset_pictureofficial(2).png" alt="GET Logo" width="180">
+    
   <h1>GET 2.0.1</h1>
   <p>Software management, your way.</p>
 </div>
