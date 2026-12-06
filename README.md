@@ -1,41 +1,41 @@
-# GET 0.1.0 — First Release
+<div align="center">
+  <img src="src/get_asset_pictureofficial.png" alt="GET Logo" width="180">
+  <h1>GET 2.0.1</h1>
+  <p>Software management, your way.</p>
+</div>
 
-## ¿Qué es GET?
+# GET 2.0.1
 
-**GET (Git Easy Tool)** es un proyecto de gestor de aplicaciones para Windows, diseñado para facilitar la obtención e instalación de programas directamente desde repositorios y publicaciones de plataformas Git, como GitHub y GitLab.
+**GET** is a Windows software installer and application manager designed to search, download, install, and manage programs from the Internet.
 
-Su objetivo es ofrecer una herramienta sencilla, rápida y accesible desde CMD, permitiendo gestionar aplicaciones mediante comandos cortos, sin tener que navegar manualmente por diferentes páginas de descargas.
+GET is built with C#, .NET, PowerShell, and CMD, with the goal of providing a simple and flexible way to manage Windows applications.
 
-GET busca simplificar la distribución de software y centralizar el acceso a aplicaciones publicadas en repositorios Git.
+## ✨ Features
 
-## ¿Qué incluye GET 0.1.0?
+- 🔎 **Internet Search:** Search for software using DuckDuckGo and Brave Search.
+- 🌐 **Direct Website Search:** Search for applications on specific websites.
+- 📥 **Download:** Download Windows `.exe` installers from HTTPS links.
+- 📦 **Installation:** Install applications with user confirmation.
+- 🔐 **Security Checks:** Display SHA-256 hashes and check Authenticode signatures.
+- 📋 **Installed Applications:** List applications registered in Windows.
+- 🗑️ **Uninstallation:** Uninstall registered applications.
+- ⚙️ **.NET Installation:** Install the .NET SDK without requiring GET to depend on .NET.
+- 🛠️ **Build:** Compile GET using the .NET SDK.
 
-Esta es la primera versión pública del proyecto e incorpora las funciones iniciales:
+## 🖥️ Technologies
 
-- **GET Help:** sistema de ayuda integrado mediante `get help`.
-- **GET Version:** consulta de la versión instalada mediante `get version`.
-- **GET Info:** comando inicial para recibir enlaces de repositorios mediante `get info`.
-- **CMD Integration:** posibilidad de ejecutar GET directamente desde CMD utilizando el comando `get`.
-- **PATH Setup:** instalador para registrar GET en el PATH del usuario de Windows.
+- C#
+- .NET 10
+- PowerShell
+- Windows CMD
 
-## Ejemplos de uso
+## 🚀 Commands
 
-```cmd
-get help
-get version
-get info https://github.com/usuario/repositorio
-```
-
-## Estado del proyecto
-
-GET se encuentra en una etapa inicial de desarrollo.
-
-Las funciones de consulta de publicaciones, descarga e instalación automática de aplicaciones desde GitHub y GitLab están previstas para futuras versiones.
-
-## Objetivo
-
-Crear un gestor de aplicaciones sencillo, independiente y accesible que permita obtener software desde repositorios Git utilizando una interfaz de comandos.
-
-**GET — Git Easy Tool**
-
-*Your software, one command away.*
+| Command | Description |
+|---|---|
+| `get help` | Display help |
+| `get version` | Display GET version |
+| `get search <name>` | Search for software |
+| `get search <name> --site <domain>` | Search a specific website |
+| `get info <number>` | Display search result information |
+| `get download <
